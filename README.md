@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi, I'm Xin Ling! 👋
+> Software Engineering Undergraduate | Aspiring Software Engineer
 
-<!--
-**XinLing8/XinLing8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at Asia Pacific University (APU), interested in building practical software applications and exploring emerging technologies.
 
-Here are some ideas to get you started:
+### 🎓 About Me
+- Bachelor of Science (Hons) in Software Engineering
+- Current CGPA: 3.95
+- Former IT Support Intern at PwC Malaysia
+- Experience in IT Asset Management and Data Analytics
+- Interested in AI, enterprise software and data-driven solutions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+Java · Python · C++ · PHP · JavaScript · R · Flutter · HTML · CSS · React · MySQL · Microsoft SQL Server · Power BI
+
+### 🚀 Featured Projects
+- Sini! Emergency Rescue Mobile Application
+- Automotive Service Centre Management System
+- Employee Attrition Classification System
+- Runtime Fitness Management System
+
+### 🏆 Achievements & Certifications
+- Malaysia Testing Cup 2026 – Certificate of Participation
+- AWS Cendekiawan Malaysia Al Learning Path - Certificate of Completion
+- Google for Education Gemini Academy Workshop 2026 – Certificate of Completion
+- L'Oréal Brandstorm 2026 – Certificate of Recognition
+- CCNA: Introduction to Networks
+- Pearson LCCI Level Certificate in Book-keeping & Accounts – Distinction
+
+### 📫 Connect With Me
+Email · LinkedIn · GitHub
